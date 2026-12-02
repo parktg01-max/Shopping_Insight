@@ -1,0 +1,2 @@
+﻿CutoffDate,TrainTransactions,TestTransactions,TrainProducts,EligibleCustomers,EvaluatedCustomers,BestK,BestF1Score
+2011-10-27 14:22:00,14825,3707,3608,1508,500,20,0.04616214533454307
