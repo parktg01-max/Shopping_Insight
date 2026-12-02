@@ -1,5 +1,7 @@
 # Shopping Insight
 
+https://shoppinginsight-8kskay4jhkxdsgtqb5njrr.streamlit.app/
+
 ## 프로젝트 소개
 
 데이터마이닝 기반 온라인 쇼핑몰 고객 분석 및
